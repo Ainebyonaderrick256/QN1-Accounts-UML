@@ -1,0 +1,6 @@
+com\victoriauniversity\banking\accounts\Statement.class
+com\victoriauniversity\banking\accounts\Customer.class
+com\victoriauniversity\banking\accounts\Account.class
+com\victoriauniversity\banking\accounts\Accounts.class
+com\victoriauniversity\banking\accounts\SavingsAccount.class
+com\victoriauniversity\banking\accounts\CurrentAccount.class
